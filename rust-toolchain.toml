@@ -15,7 +15,7 @@
 # This is the TOOLCHAIN, not the MSRV. `rust-version` in Cargo.toml
 # (1.89) is the floor consumers must clear and is a separate promise.
 [toolchain]
-channel    = "1.98.0"
+channel    = "1.100.1"
 components = ["rustfmt", "clippy"]
 # The release build targets. Declared here so a fresh checkout — and a
 # CI runner — has them without a separate `rustup target add`.
