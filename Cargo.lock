@@ -1616,7 +1616,6 @@ dependencies = [
  "tonic",
  "tower 0.5.3",
  "tracing",
- "tracing-subscriber",
  "x509-parser",
  "zbus",
 ]
@@ -1633,7 +1632,6 @@ name = "pg-agent-proto"
 version = "0.10.1"
 dependencies = [
  "prost",
- "prost-types",
  "protoc-bin-vendored",
  "tonic",
  "tonic-build",
